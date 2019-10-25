@@ -7,7 +7,7 @@ __10/25(Fri)追記__ ステージ難易度は１～４。ステージ難易度�
 ### 使用例
 属性をつける(ステージ難易度2以上の)場合
 ```C#
-var nems = new NewTowelExtendedMagicSkill("https://line.me/hoge", 3, "FIRE");
+var nems = new NewTowelExtendedMagicSkill("https://line.me/hoge", 3, "FIRE", Application.streamingAssetsPath+"/spells.db");
 
 string spell1 = nems.Spell1;
 string spell2 = nems.Spell2;
@@ -16,7 +16,7 @@ int power = nems.Power;
 ```
 __10/25(Fri)追記__ 属性を付けない(ステージ難易度1の)場合のインスタンス化
 ```C#
-var nems2 = new NewTowelExtendedMagicSkill("https://line.me/hoge", 1, null); //上述の通り第3引数がnullであることに注意
+var nems2 = new NewTowelExtendedMagicSkill("https://line.me/hoge", 1, null, Application.streamingAssetsPath+"/spells.db"); //上述の通り第3引数がnullであることに注意
 ```
  属性をつけない場合、インスタンスのフィールドAttributeを参照してもnullが返るので注意。<br>
  <br>
