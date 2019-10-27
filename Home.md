@@ -11,7 +11,7 @@ var nems = new NewTowelExtendedMagicSkill("https://line.me/hoge", 3, "FIRE", App
 
 string spell1 = nems.Spell1;
 string spell2 = nems.Spell2;
-string attribute = nems.nems.Attribute;
+string attribute = nems.Attribute;
 int power = nems.Power;
 ```
 __10/25(Fri)追記__ 属性を付けない(ステージ難易度1の)場合のインスタンス化
